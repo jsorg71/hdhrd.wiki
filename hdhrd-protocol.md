@@ -1,0 +1,1 @@
+hdhrd uses a unix domain socket for communication with applications that want to access media from over the air broadcast.
